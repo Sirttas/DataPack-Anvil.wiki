@@ -19,3 +19,10 @@ public class MyDataManager extends DataManager<MyData> {
 	}
 }
 ```
+Then you can simply need to send an IMC with the DataManager to inform DataPack Anvil of your DataManager.
+```java
+	private void enqueueIMC(InterModEnqueueEvent event) {
+		MY_DATA_MANAGER.enqueueIMC(new ResourceLoaction("mymod", "mydata"));
+	}
+```
+It's recommended to store it in a static field as it will be used to access the data later.
