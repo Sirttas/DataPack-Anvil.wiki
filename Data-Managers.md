@@ -5,7 +5,7 @@ You first need to create a simple DataManager like this:
 public class MyDataManager extends DataManager<MyData> {
 
 	public MyDataManager () {
-		super(MyData.class, MyData.SERIALIZER, MyData.FOLDER);
+		super(MyData.class, MyData.SERIALIZER, "mymod_mydata");
 	}
 
 	@Override
