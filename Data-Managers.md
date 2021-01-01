@@ -15,9 +15,7 @@ public class MyDataManager extends DataManager<MyData> {
 
 	@Override
 	protected void refresh() {
-		// acction to do uppon refresh of this data
+		// action to do upon refresh of this data
 	}
-
-
 }
 ```
