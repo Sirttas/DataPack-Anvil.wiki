@@ -4,7 +4,7 @@ You first need to create a simple DataManager like this:
 ```java
 public class MyDataManager extends DataManager<MyData> {
 
-	public MyDataManager () {
+	public MyDataManager() {
 		super(MyData.class, MyData.SERIALIZER, "mymod_mydata");
 	}
 
