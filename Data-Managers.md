@@ -68,3 +68,4 @@ public class MyDataSerializer implements IJsonDataSerializer<MyData> {
 	}
 }
 ```
+The serializer is set during the DataManager construction.
