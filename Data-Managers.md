@@ -1,5 +1,17 @@
 Data Managers are used to define a new data type in the datapack. It offers automatic reload and broadcast from server to client.
 
+We will work with a simple data like this:
+
+```java
+public class MyData {
+
+	 private String stringValue;
+	 private int integerValue;
+
+// getters and setters...
+}
+```
+
 You first need to create a simple DataManager like this:
 ```java
 public class MyDataManager extends DataManager<MyData> {
