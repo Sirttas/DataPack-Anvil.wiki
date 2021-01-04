@@ -38,3 +38,33 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 }
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
+
+Finally you also need a serializer:
+```java
+public class MyDataSerializer implements IJsonDataSerializer<MyData> {
+
+	@Override
+	public MyData read(JsonObject json) {
+		MyData myData = new MyData();
+
+		myData.setStringValue(JSONUtils.getString(json, "stringValue"));
+		myData.setIntegerValue(JSONUtils.getInt(json, "integerValue"));
+		myData;
+	}
+
+	@Override
+	public MyData read(PacketBuffer buf) {
+		MyData myData = new MyData();
+
+		myData.setStringValue(buf.readString());
+		myData.setIntegerValue(buf.readInt());
+		myData;
+	}
+
+	@Override
+	public void write(MyData myData, PacketBuffer buf) {
+		buf.writeString(myData.getStringValue());
+		buf.writeInt(myData.getIntegerValue());
+	}
+}
+```
