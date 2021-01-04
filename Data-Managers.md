@@ -1,6 +1,6 @@
 Data Managers are used to define a new data type in the datapack. It offers automatic reload and broadcast from server to client.
 
-We will work with a simple data like this:
+We will work with a simple data:
 
 ```java
 public class MyData {
@@ -17,7 +17,7 @@ You first need to create a simple DataManager like this:
 public class MyDataManager extends DataManager<MyData> {
 
 	public MyDataManager() {
-		super(MyData.class, MyData.SERIALIZER, "mymod_mydata");
+		super(MyData.class, new MyDataSerializer(), "mymod_mydata");
 	}
 
 	@Override
