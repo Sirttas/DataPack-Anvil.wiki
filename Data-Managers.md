@@ -77,4 +77,4 @@ public class MyDataSerializer implements IJsonDataSerializer<MyData> {
 	}
 }
 ```
-The serializer is set during the DataManager construction.
+Both the codec or the serializer are set during the DataManager construction.
