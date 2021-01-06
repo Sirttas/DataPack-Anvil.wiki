@@ -12,6 +12,7 @@ public class MyData {
 }
 ```
 
+
 You first need to create a simple DataManager like this:
 ```java
 public class MyDataManager extends DataManager<MyData> {
@@ -38,6 +39,7 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 }
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
+
 
 Finally you also need a serializer or a Codec.
 
