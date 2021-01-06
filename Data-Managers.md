@@ -1,5 +1,6 @@
 Data Managers are used to define a new data type in the datapack. It offers automatic reload and broadcast from server to client.
 
+### Data
 We will work with a simple data:
 
 ```java
@@ -11,9 +12,8 @@ public class MyData {
 // getters and setters...
 }
 ```
-  
 
-
+### DataManager
 You first need to create a simple DataManager like this:
 ```java
 public class MyDataManager extends DataManager<MyData> {
@@ -40,9 +40,8 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 }
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
-  
 
-
+### Serialization
 Finally you also need a serializer or a Codec.
 
 You can find more resources about mojang codecs here:  
