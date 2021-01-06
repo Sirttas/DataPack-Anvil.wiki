@@ -17,7 +17,7 @@ You first need to create a simple DataManager like this:
 public class MyDataManager extends DataManager<MyData> {
 
 	public MyDataManager() {
-		super(MyData.class, new MyDataSerializer(), "mymod_mydata");
+		super(MyData.class, new MyDataSerializer() /*or MyData.CODEC*/, "mymod_mydata");
 	}
 
 	@Override
@@ -39,7 +39,12 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
 
-Finally you also need a serializer or a Codec:
+Finally you also need a serializer or a Codec.
+You can find more resources about mojang codecs here:
+https://gist.github.com/Drullkus/1bca3f2d7f048b1fe03be97c28f87910
+https://forge.gemwire.uk/wiki/Codecs
+
+Here is a simple serializer examble:
 ```java
 public class MyDataSerializer implements IJsonDataSerializer<MyData> {
 
@@ -69,7 +74,3 @@ public class MyDataSerializer implements IJsonDataSerializer<MyData> {
 }
 ```
 The serializer is set during the DataManager construction.
-
-You can find more resources about mojang codecs here:
-https://gist.github.com/Drullkus/1bca3f2d7f048b1fe03be97c28f87910
-https://forge.gemwire.uk/wiki/Codecs
