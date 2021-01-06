@@ -39,7 +39,7 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
 
-Finally you also need a serializer:
+Finally you also need a serializer or a Codec:
 ```java
 public class MyDataSerializer implements IJsonDataSerializer<MyData> {
 
@@ -69,3 +69,7 @@ public class MyDataSerializer implements IJsonDataSerializer<MyData> {
 }
 ```
 The serializer is set during the DataManager construction.
+
+You can find more resources about mojang codecs here:
+https://gist.github.com/Drullkus/1bca3f2d7f048b1fe03be97c28f87910
+https://forge.gemwire.uk/wiki/Codecs
