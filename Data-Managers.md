@@ -59,4 +59,4 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 	}));
 }
 ```
-Both the codec or the serializer are set during the DataManager construction.
+It's strongly recommended to use a codec over a serializer.
