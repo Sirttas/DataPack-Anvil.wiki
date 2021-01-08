@@ -16,27 +16,12 @@ public class MyData {
 ### DataManager
 You first need to create a simple DataManager like this:
 ```java
-public class MyDataManager extends DataManager<MyData> {
-
-	public MyDataManager() {
-		super(MyData.class, new MyDataSerializer() /*or MyData.CODEC*/, "mymod_mydata");
-	}
-
-	@Override
-	public String getName() {
-		return "mymod mydata";
-	}
-
-	@Override
-	protected void refresh() {
-		// action to do upon refresh of this data
-	}
-}
+public static final IDataManager<MyData> MY_DATA_MANAGER_MANAGER = DataManagerFactory.simple(MyData.class, "mymod_mydata");
 ```
 Then you can simply need to send an IMC with the DataManager to inform DataPack Anvil of your DataManager.
 ```java
 private void enqueueIMC(InterModEnqueueEvent event) {
-	MY_DATA_MANAGER.enqueueIMC(new ResourceLoaction("mymod", "mydata"));
+	DataManagerIMC.enqueue(() -> new DataManagerIMC<>((new ResourceLoaction("mymod", "mydata"), MY_DATA_MANAGER).withCodec(MyData.CODEC));
 }
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
@@ -48,33 +33,26 @@ You can find more resources about mojang codecs here:
 https://gist.github.com/Drullkus/1bca3f2d7f048b1fe03be97c28f87910  
 https://forge.gemwire.uk/wiki/Codecs
 
-Here is a simple serializer examble:
+If we wanted to use a serializer we would have done something like:
 ```java
-public class MyDataSerializer implements IJsonDataSerializer<MyData> {
-
-	@Override
-	public MyData read(JsonObject json) {
+private void enqueueIMC(InterModEnqueueEvent event) {
+	DataManagerIMC.enqueue(() -> new DataManagerIMC<>((new ResourceLoaction("mymod", "mydata"), MY_DATA_MANAGER).withSerializer(
+	json -> {
 		MyData myData = new MyData();
 
 		myData.setStringValue(JSONUtils.getString(json, "stringValue"));
 		myData.setIntegerValue(JSONUtils.getInt(json, "integerValue"));
 		myData;
-	}
-
-	@Override
-	public MyData read(PacketBuffer buf) {
+	}, buf -> {
 		MyData myData = new MyData();
 
 		myData.setStringValue(buf.readString());
 		myData.setIntegerValue(buf.readInt());
 		myData;
-	}
-
-	@Override
-	public void write(MyData myData, PacketBuffer buf) {
+	}, (buf, myData) -> {
 		buf.writeString(myData.getStringValue());
 		buf.writeInt(myData.getIntegerValue());
-	}
+	}));
 }
 ```
 Both the codec or the serializer are set during the DataManager construction.
