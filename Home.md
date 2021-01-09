@@ -2,6 +2,5 @@ Welcome to the **DataPack Anvil** a library mod used to facilitate creation of d
 
 * [Data Manager](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers)
 * [@DataHolder](https://github.com/Sirttas/DataPack-Anvil/wiki/@DataHolder)
-* Events
 * Codec tools
 * Serializable Block Predicates
