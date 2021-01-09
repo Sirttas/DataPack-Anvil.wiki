@@ -52,6 +52,6 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 
 A few block predicates are already present:
 
-
+* [Any](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#any)
 
 ### dpanvil:any
