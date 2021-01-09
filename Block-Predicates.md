@@ -64,7 +64,7 @@ A few block predicates are already present:
 
 ### `dpanvil:any`
 This predicate always return `true`.  
-ex:
+example:
 ```json
 {
     "type": "dpanvil:any"
