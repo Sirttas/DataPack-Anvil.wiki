@@ -60,8 +60,10 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 It's strongly recommended to use a codec over a serializer.
 
 ### Events
+DataPack Anvil provaide 2 events: `DataManagerReloadEvent` and `DataPackReloadCompletEvent`.
 
-
+* `DataManagerReloadEvent` is a generic event and will be fired once the data manager handling its type has been leaded/reloaded.
+* `DataPackReloadCompletEvent` is fired once all data from vanilla and DataPack Anvil has been loaded/reladed. Client side it is fired once all data from the server had been sychronized.
 
 ### @DataHolder
 `@DataHolder` is an annotation that will automatically set a field with the corresponding data found in the pack. It's realy close to the forge `@ObjectHolder`.
