@@ -118,11 +118,34 @@ Example:
 ```
 
 ### `dpanvil:block`
-This predicate is `true` when the tested block match its block.  
+This predicate is `true` if  the tested block match its block.  
 Example:
 ```
 {
     "type": "dpanvil:block",
     "block": "minecraft:stone"
+}
+```
+
+### `dpanvil:blocks`
+This predicate is `true` if the tested block match one of its blocks.  
+Example:
+```
+{
+    "type": "dpanvil:blocks",
+    "block": [
+        "minecraft:stone",
+        "minecraft:dirt"
+    ]
+}
+```
+
+### `dpanvil:tag`
+This predicate is `true` if its tag contains the tested block.  
+Example:
+```
+{
+    "type": "dpanvil:tag",
+    "tag": "minecraft:planks"
 }
 ```
