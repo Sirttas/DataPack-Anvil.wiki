@@ -53,7 +53,7 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 A few block predicates are already present:
 
 * [Any](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
-* [None](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [None](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilnone)
 * [And](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 * [Or](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 * [Not](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
@@ -68,5 +68,14 @@ example:
 ```json
 {
     "type": "dpanvil:any"
+}
+```
+
+### `dpanvil:none`
+This predicate always return `true`.  
+example:
+```json
+{
+    "type": "dpanvil:none"
 }
 ```
