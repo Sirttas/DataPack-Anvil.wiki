@@ -56,15 +56,15 @@ A few block predicates are already present:
 * [None](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilnone)
 * [And](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanviland)
 * [Or](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilor)
-* [Not](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
-* [Block](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
-* [Blocks](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
-* [Tag](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
-* [BlockSate](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [Not](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilnot)
+* [Block](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilblock)
+* [Blocks](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilblocks)
+* [Tag](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanviltag)
+* [BlockSate](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilblockstate)
 
 ### `dpanvil:any`
 This predicate always return `true`.  
-example:
+Example:
 ```
 {
     "type": "dpanvil:any"
@@ -73,7 +73,7 @@ example:
 
 ### `dpanvil:none`
 This predicate always return `false`.  
-example:
+Example:
 ```
 {
     "type": "dpanvil:none"
@@ -82,7 +82,7 @@ example:
 
 ### `dpanvil:and`
 This predicate will be `true` if all the predicates it contains are `true`.  
-example:
+Example:
 ```
 {
     "type": "dpanvil:and",
@@ -95,12 +95,24 @@ example:
 
 ### `dpanvil:or`
 This predicate will be `true` if any predicate it contains is `true`.  
-example:
+Example:
 ```
 {
     "type": "dpanvil:or",
     "values": [
         ...
     ]
+}
+```
+
+### `dpanvil:not`
+This predicate will be `true` if the predicate it contains is `false`.  
+Example:
+```
+{
+    "type": "dpanvil:not",
+    "value": {
+        ...
+    }
 }
 ```
