@@ -19,7 +19,7 @@ You first need to create a simple DataManager like this:
 public static final IDataManager<MyData> MY_DATA_MANAGER = DataManagerFactory.simple(MyData.class, "mymod_mydata");
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
-You can also set a default value when there is no data using `DataManagerFactory#defaulted`
+You can also set a default value when there is no data using `DataManagerFactory#defaulted`. Finally you ca create your own data manager by implementing the `IDataManager` interface.
 
 Then you can simply need to send an IMC with the DataManager to inform DataPack Anvil of your DataManager.
 ```java
