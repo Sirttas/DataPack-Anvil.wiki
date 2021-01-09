@@ -3,4 +3,4 @@ Welcome to the **DataPack Anvil** a library mod used to facilitate creation of d
 * [Data Manager](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers)
 * [@DataHolder](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers#dataholder)
 * [Events](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers#events)
-* Serializable Block Predicates
+* [Serializable Block Predicates](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates)
