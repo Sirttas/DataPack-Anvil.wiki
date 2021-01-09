@@ -81,7 +81,7 @@ Example:
 ```
 
 ### `dpanvil:and`
-This predicate will be `true` if all the predicates it contains are `true`.  
+This predicate is `true` if all the predicates it contains are `true`.  
 Example:
 ```
 {
@@ -94,7 +94,7 @@ Example:
 
 
 ### `dpanvil:or`
-This predicate will be `true` if any predicate it contains is `true`.  
+This predicate is `true` if any predicate it contains is `true`.  
 Example:
 ```
 {
@@ -106,7 +106,7 @@ Example:
 ```
 
 ### `dpanvil:not`
-This predicate will be `true` if the predicate it contains is `false`.  
+This predicate is `true` if the predicate it contains is `false`.  
 Example:
 ```
 {
@@ -114,5 +114,15 @@ Example:
     "value": {
         ...
     }
+}
+```
+
+### `dpanvil:block`
+This predicate is `true` when the tested block match its block.  
+Example:
+```
+{
+    "type": "dpanvil:block",
+    "block": "minecraft:stone"
 }
 ```
