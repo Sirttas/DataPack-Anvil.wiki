@@ -54,8 +54,8 @@ A few block predicates are already present:
 
 * [Any](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 * [None](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilnone)
-* [And](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
-* [Or](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [And](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanviland)
+* [Or](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilor)
 * [Not](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 * [Block](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 * [Blocks](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
@@ -77,5 +77,30 @@ example:
 ```json
 {
     "type": "dpanvil:none"
+}
+```
+
+### `dpanvil:and`
+This predicate will be `true` if all the predicates it contains are `true`.  
+example:
+```json
+{
+    "type": "dpanvil:and",
+    "values": [
+    ...
+    ]
+}
+```
+
+
+### `dpanvil:or`
+This predicate will be `true` if any predicate it contains is `true`.  
+example:
+```json
+{
+    "type": "dpanvil:or",
+    "values": [
+    ...
+    ]
 }
 ```
