@@ -48,7 +48,7 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 }
 ```
 
-# Predicatees
+# Predicates
 
 A few block predicates are already present:
 
