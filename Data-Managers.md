@@ -16,7 +16,7 @@ public class MyData {
 ### DataManager
 You first need to create a simple DataManager like this:
 ```java
-public static final IDataManager<MyData> MY_DATA_MANAGER_MANAGER = DataManagerFactory.simple(MyData.class, "mymod_mydata");
+public static final IDataManager<MyData> MY_DATA_MANAGER = DataManagerFactory.simple(MyData.class, "mymod_mydata");
 ```
 It's recommended to store it in a static field as it will be used to access the data later.
 You can also set a default value when there is no data using `DataManagerFactory#defaulted`
