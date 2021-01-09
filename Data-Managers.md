@@ -60,9 +60,9 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 It's strongly recommended to use a codec over a serializer.
 
 ### Events
-DataPack Anvil provaide 2 events: `DataManagerReloadEvent` and `DataPackReloadCompletEvent`.
+DataPack Anvil provaide 2 events: `DataManagerReloadEvent<T>` and `DataPackReloadCompletEvent`.
 
-* `DataManagerReloadEvent` is a generic event and will be fired once the data manager handling its type has been leaded/reloaded.
+* `DataManagerReloadEvent<T>` is a generic event and will be fired once the data manager handling its type has been leaded/reloaded.
 * `DataPackReloadCompletEvent` is fired once all data from vanilla and DataPack Anvil has been loaded/reladed. Client side it is fired once all data from the server had been sychronized.
 
 ### @DataHolder
