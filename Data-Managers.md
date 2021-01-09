@@ -68,5 +68,7 @@ It's strongly recommended to use a codec over a serializer.
 
 You can use it like this:
 
+```java
 @DataHolder("mymod:mydata") public static MyData MY_DATA;
+```
 It is important ton note that if the data isn't present in the pack this will be null and may cause crash is someone remove it from the datapack.
