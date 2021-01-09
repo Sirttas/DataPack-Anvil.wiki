@@ -4,7 +4,7 @@ DataPack Anvil provide Advanced block predicates that can be serialized in datap
 The Interface provide the `IBlockPosPredicate#test(IWorldReader, BlockPos)` that allow us to check if the block at those coordinates match our predicate.
 
 ## Data
-Lets take back the example we use in [Data Manager](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers), here is our data with a predicate:
+Lets take back the example we use in [Data Manager](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers#data), here is our data with a predicate:
 
 ```java
 public class MyData {
@@ -18,3 +18,32 @@ public class MyData {
 ```
 ## Serialization
 But we still need to serialize and deserialize it.
+
+If you are working with codecs you ca simply use the block predicate codec `BlockPosPredicates#CODEC`.
+
+If you are using Serializer you can use the `BlockPosPredicateSerializer` class that provide 4 methode to serialize and deserialize a predicate to json and PacketBuffer. With our example it will look like this:
+
+```java
+private void enqueueIMC(InterModEnqueueEvent event) {
+	DataManagerIMC.enqueue(() -> new DataManagerIMC<>((new ResourceLoaction("mymod", "mydata"), MY_DATA_MANAGER).withSerializer(
+	json -> {
+		MyData myData = new MyData();
+
+		myData.setStringValue(JSONUtils.getString(json, "stringValue"));
+		myData.setIntegerValue(JSONUtils.getInt(json, "integerValue"));
+		myData.setPredicate(BlockPosPredicateSerializer.read(json.get(predicate)));
+		myData;
+	}, buf -> {
+		MyData myData = new MyData();
+
+		myData.setStringValue(buf.readString());
+		myData.setIntegerValue(buf.readInt());
+		myData.setPredicate(BlockPosPredicateSerializer.read(buf));
+		myData;
+	}, (buf, myData) -> {
+		buf.writeString(myData.getStringValue());
+		buf.writeInt(myData.getIntegerValue());
+		BlockPosPredicateSerializer.write(buf, myData.getPredicate());
+	}));
+}
+```
