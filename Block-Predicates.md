@@ -87,7 +87,7 @@ example:
 {
     "type": "dpanvil:and",
     "values": [
-    ...
+        {...}
     ]
 }
 ```
@@ -100,7 +100,7 @@ example:
 {
     "type": "dpanvil:or",
     "values": [
-    ...
+        {...}
     ]
 }
 ```
