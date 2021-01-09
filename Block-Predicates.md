@@ -72,7 +72,7 @@ example:
 ```
 
 ### `dpanvil:none`
-This predicate always return `true`.  
+This predicate always return `false`.  
 example:
 ```json
 {
