@@ -1,6 +1,6 @@
 DataPack Anvil provide Advanced block predicates that can be serialized in datapacks. They all inherit from the `IBlockPosPredicate`.
 
-##Uage
+## Uage
 Lets take back the example we use in [Data Manager](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers), here is our data with a predicate:
 
 ```java
