@@ -15,4 +15,5 @@ public class MyData {
 ```
 
 We can now call ```java
-myData.getPredicate().test(world, blockPos);```
+myData.getPredicate().test(world, blockPos);
+```
