@@ -1,6 +1,6 @@
 Data Managers are used to define a new data type in the datapack. It offers automatic reload and broadcast from server to client.
 
-### Data
+# Data
 We will work with a simple data:
 
 ```java
@@ -13,7 +13,7 @@ public class MyData {
 }
 ```
 
-### DataManager
+# DataManager
 You first need to create a simple DataManager like this:
 ```java
 public static final IDataManager<MyData> MY_DATA_MANAGER = DataManagerFactory.simple(MyData.class, "mymod_mydata");
@@ -28,7 +28,7 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 }
 ```
 
-### Serialization
+# Serialization
 Finally you also need a serializer or a Codec.
 
 You can find more resources about mojang codecs here:  
@@ -59,13 +59,13 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 ```
 It's strongly recommended to use a codec over a serializer.
 
-### Events
+# Events
 DataPack Anvil provaide 2 events: `DataManagerReloadEvent<T>` and `DataPackReloadCompletEvent`.
 
 * `DataManagerReloadEvent<T>` is a generic event and will be fired once the data manager handling its type has been leaded/reloaded.
 * `DataPackReloadCompletEvent` is fired once all data from vanilla and DataPack Anvil has been loaded/reladed. Client side it is fired once all data from the server had been sychronized.
 
-### @DataHolder
+# @DataHolder
 `@DataHolder` is an annotation that will automatically set a field with the corresponding data found in the pack. It's realy close to the forge `@ObjectHolder`.
 
 You can use it like this:
