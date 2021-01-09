@@ -65,7 +65,7 @@ A few block predicates are already present:
 ### `dpanvil:any`
 This predicate always return `true`.  
 example:
-```json
+```
 {
     "type": "dpanvil:any"
 }
@@ -74,7 +74,7 @@ example:
 ### `dpanvil:none`
 This predicate always return `false`.  
 example:
-```json
+```
 {
     "type": "dpanvil:none"
 }
@@ -83,11 +83,11 @@ example:
 ### `dpanvil:and`
 This predicate will be `true` if all the predicates it contains are `true`.  
 example:
-```json
+```
 {
     "type": "dpanvil:and",
     "values": [
-        {...}
+        ...
     ]
 }
 ```
@@ -96,11 +96,11 @@ example:
 ### `dpanvil:or`
 This predicate will be `true` if any predicate it contains is `true`.  
 example:
-```json
+```
 {
     "type": "dpanvil:or",
     "values": [
-        {...}
+        ...
     ]
 }
 ```
