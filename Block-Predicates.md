@@ -62,4 +62,4 @@ A few block predicates are already present:
 * [Tag](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 * [BlockSate](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 
-### dpanvil:any
+### `dpanvil:any`
