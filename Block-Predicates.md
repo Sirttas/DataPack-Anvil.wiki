@@ -52,14 +52,14 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 
 A few block predicates are already present:
 
-* [Any](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#any)
-* [None](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#none)
-* [And](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#and)
-* [Or](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#or)
-* [Not](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#not)
-* [Block](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#any)
-* [Blocks](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#any)
-* [Tag](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#any)
-* [BlockSate](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#any)
+* [Any](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [None](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [And](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [Or](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [Not](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [Block](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [Blocks](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [Tag](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
+* [BlockSate](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 
 ### dpanvil:any
