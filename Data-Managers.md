@@ -59,6 +59,10 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 ```
 It's strongly recommended to use a codec over a serializer.
 
+### Events
+
+
+
 ### @DataHolder
 `@DataHolder` is an annotation that will automatically set a field with the corresponding data found in the pack. It's realy close to the forge `@ObjectHolder`.
 
