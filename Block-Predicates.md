@@ -63,3 +63,10 @@ A few block predicates are already present:
 * [BlockSate](https://github.com/Sirttas/DataPack-Anvil/wiki/Block-Predicates#dpanvilany)
 
 ### `dpanvil:any`
+This predicate always return `true`.  
+ex:
+```json
+{
+    "type": "dpanvil:any"
+}
+```
