@@ -16,10 +16,14 @@ public class MyData {
 # DataManager
 You first need to create a simple DataManager like this:
 ```java
-public static final IDataManager<MyData> MY_DATA_MANAGER = DataManagerFactory.simple(MyData.class, "mymod_mydata");
+public static final IDataManager<MyData> MY_DATA_MANAGER = IDataManager.builder(MyData.class, "mymod_mydata").build();
 ```
-It's recommended to store it in a static field as it will be used to access the data later.
-You can also set a default value when there is no data using `DataManagerFactory#defaulted`. Finally you can create your own data manager by implementing the `IDataManager` interface.
+It's recommended to store it in a static field as it will be used to access the data later.  
+`IDataManager#Builder` provide:
+* `withDefault` set the default value to use.
+* `withIdSetter` take a `BiConsumer<T, ResourceLocation>` to be called after the creation of a data to set its id it should look something like this: `withIdSetter(MyData::setId)`.
+
+Finally you can create your own data manager by implementing the `IDataManager` interface.
 
 Then you can simply need to send an IMC with the DataManager to inform DataPack Anvil of your DataManager.
 ```java
