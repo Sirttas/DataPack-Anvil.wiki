@@ -48,6 +48,16 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 }
 ```
 
+
+# Logic
+
+Block predicates offers a few methods to create them using logic operators. This includes:
+* `not` to get thin inverse of the current predicate
+* `and` to create an and operation between multiple predicates
+* `or` to create an or operation between multiple predicates
+* `match` can take a `Block`, an array of `Block`, a `ITag<Block>` or a `BlockState`. this will gives you a predicate that check if a block match the corresponding argument.
+
+
 # Predicates
 
 A few block predicates are already present:
@@ -149,3 +159,6 @@ Example:
     "tag": "minecraft:planks"
 }
 ```
+
+### `dpanvil:blockstate`
+This predicate is `true` if its blockstate match the tested blockstate.  
