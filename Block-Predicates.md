@@ -161,4 +161,15 @@ Example:
 ```
 
 ### `dpanvil:blockstate`
-This predicate is `true` if its blockstate match the tested blockstate.  
+This predicate is `true` if its blockstate match the tested blockstate.    
+BlockStates can be found here: https://minecraft.gamepedia.com/Block_states  
+Example:
+```
+{
+    "type": "dpanvil:blockstate",
+    "Name": "minecraft:wheat",
+    "Properties": [
+        ...
+    ]
+}
+```
