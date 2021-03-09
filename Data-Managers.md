@@ -22,7 +22,7 @@ It's recommended to store it in a static field as it will be used to access the 
 `IDataManager#Builder` provide:
 * `withDefault` set the default value to use.
 * `withIdSetter` take a `BiConsumer<T, ResourceLocation>` to be called after the creation of a data to set its id it should look something like this: `withIdSetter(MyData::setId)`.
-* `merged` allows you to create a composed data from al the occurrence of it in all the different datapacks (like tags do). You will need a merging function (`Function<Stream<R>, T>` where `R` is the raw type before merging). 
+* `merged` allows you to create a composed data from al the occurrence of it in all the different datapacks (like tags do). You will need a merging function (`Function<Stream<R>, T>` where `R` is the raw type before merging).  
   It exist in 3 version:
   * one that only take a mlerging function, in this one the raw and the working type **must be the same**.
   * on that take a `Decoder` (aka a `Codec`) for to parse the raw type.
