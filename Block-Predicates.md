@@ -179,3 +179,20 @@ Example:
     ]
 }
 ```
+
+
+# Custom Predicates
+
+You can create your own implementation of `IBlockPostPredicate` for your own needs. you only need to implement two methods:
+* `test`: called when you want to test if this predicate is true or false
+* `getType`: return the type of predicate (can be retrieved using an `@ObjectHolder`)
+
+then you need to add it to the `BlockPosPredicateType` forge registry:
+```java
+@SubscribeEvent
+public static void registerBlockPosPredicateSerializers(RegistryEvent.Register<BlockPosPredicateType<?>> event) {
+	IForgeRegistry<BlockPosPredicateType<?>> registry = event.getRegistry();
+
+	registry.register(new BlockPosPredicateType<>(MyPredicate.CODEC).setRegistryName(new ResourceLocation("mymod", "my_predicate"));
+}
+```
