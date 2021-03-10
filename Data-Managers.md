@@ -66,6 +66,8 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 	}));
 }
 ```
+Note: it is not required to create a json deserialization fonction if you are using a custom implementation of `IDataManager` or you are using a merged data manager with raw type.
+
 It's strongly recommended to use a codec over a serializer.
 
 # Events
