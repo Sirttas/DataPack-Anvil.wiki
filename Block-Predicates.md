@@ -187,7 +187,7 @@ You can create your own implementation of `IBlockPostPredicate` for your own nee
 * `test`: called when you want to test if this predicate is true or false
 * `getType`: return the type of predicate (can be retrieved using an `@ObjectHolder`)
 
-then you need to add it to the `BlockPosPredicateType` forge registry:
+Then you need to add it to the `BlockPosPredicateType` forge registry:
 ```java
 @SubscribeEvent
 public static void registerBlockPosPredicateSerializers(RegistryEvent.Register<BlockPosPredicateType<?>> event) {
@@ -196,3 +196,5 @@ public static void registerBlockPosPredicateSerializers(RegistryEvent.Register<B
 	registry.register(new BlockPosPredicateType<>(MyPredicate.CODEC).setRegistryName(new ResourceLocation("mymod", "my_predicate"));
 }
 ```
+
+Note: you need to use a codec, take a look [here](https://github.com/Sirttas/DataPack-Anvil/wiki/Data-Managers#serialization) for useful links on how codecs work.
