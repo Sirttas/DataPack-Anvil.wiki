@@ -21,7 +21,13 @@ But we still need to serialize and deserialize it.
 
 If you are working with codecs you ca simply use the block predicate codec `IBlockPosPredicate#CODEC`.
 
-If you are using serializer there are 4 methods in `IBlockPosPredicate` to serialize and deserialize a predicate to json and PacketBuffer. With our example it will look like this:
+If you are using serializer there are 4 methods in `IBlockPosPredicate` to serialize and deserialize a predicate to json and PacketBuffer.
+* `JsonElement write()`
+* `write(PacketBuffer)`
+* `IBlockPosPredicate read(JsonElement)`
+* `IBlockPosPredicate read(PacketBuffer)`
+
+With our example it will look like this:
 
 ```java
 private void enqueueIMC(InterModEnqueueEvent event) {
