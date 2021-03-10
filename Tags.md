@@ -24,3 +24,28 @@ DataTagIMC.enqueue(() -> new DataTagIMC<>(MY_DATA_MANAGER, MyTags.MyData.MY_DATA
 public static final INamedTag<MyData> MY_DATA_TAG1 = MY_DATA_TAGS.createWrapperTag(new ResourceLocation("mymod", "mydata_tag1"));
 ```
 
+
+# Datagen
+
+Since vanilla `TagsProvider` is bound to a Registry you cannot use those for datagen of dpanvil tags. To do so you have to use a `DataTagsProvider` that works the same way, in our example it will look like this:
+
+```java
+public class MyDataTagsProvider extends DataTagsProvider<MyData> {
+
+	public MyDataTagsProvider(DataGenerator generatorIn, ExistingFileHelper existingFileHelper) {
+		super(generatorIn, MyMod.MY_DATA_MANAGER, "mymod", existingFileHelper);
+	}
+
+	@Override
+	protected void registerTags() {
+		getOrCreateBuilder(MyTags.MyData.MY_DATA_TAG1).add(new ResourceLocation("mymod", "mydata1"), new ResourceLocation("mymod", "mydata2"));
+	}
+	
+	@Override
+	public String getName() {
+		return "My mod, my data tags";
+	}
+}
+```
+
+Note: these tags will be stored in the `dpanvil_tags` folder instead of the traditional `tags` folder.
