@@ -24,6 +24,7 @@ DataTagIMC.enqueue(() -> new DataTagIMC<>(MY_DATA_MANAGER, MyTags.MyData.MY_DATA
 public static final INamedTag<MyData> MY_DATA_TAG1 = MY_DATA_TAGS.createWrapperTag(new ResourceLocation("mymod", "mydata_tag1"));
 ```
 
+Note: In contrary of vanilla tags dp anvil wrapper tags are optional by default meaning that using them if absent or uninitialized will work like using an empty tag.
 
 # Datagen
 
