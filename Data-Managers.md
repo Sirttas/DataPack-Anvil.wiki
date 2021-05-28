@@ -54,13 +54,13 @@ private void enqueueIMC(InterModEnqueueEvent event) {
 
 		myData.setStringValue(JSONUtils.getString(json, "stringValue"));
 		myData.setIntegerValue(JSONUtils.getInt(json, "integerValue"));
-		myData;
+		return myData;
 	}, buf -> {
 		MyData myData = new MyData();
 
 		myData.setStringValue(buf.readString());
 		myData.setIntegerValue(buf.readInt());
-		myData;
+		return myData;
 	}, (buf, myData) -> {
 		buf.writeString(myData.getStringValue());
 		buf.writeInt(myData.getIntegerValue());
