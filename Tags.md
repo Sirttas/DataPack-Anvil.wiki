@@ -28,7 +28,7 @@ Note: In contrary of vanilla tags dp anvil wrapper tags are optional by default 
 
 # Datagen
 
-Since vanilla `TagsProvider` is bound to a Registry you cannot use those for datagen of dpanvil tags. To do so you have to use a `DataTagsProvider` that works the same way, in our example it will look like this:
+Since vanilla `TagsProvider` is bound to a Registry you cannot use those for datagen of dpanvil tags. To do so you have to use an `AbstractDataTagsProvider` that works the same way, in our example it will look like this:
 
 ```java
 public class MyDataTagsProvider extends AbstractDataTagsProvider<MyData> {
